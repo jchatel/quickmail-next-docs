@@ -50,6 +50,8 @@ API rate limit is 10 requests per 10 seconds.
   - Listing Opportunities
   - Getting an Opportunity
   - Replying to an Opportunity
+  - Setting an Opportunity's state (Pending, Archived, Active)
+  - Snoozing an Opportunity
   - Moving to the next page
   - Filtering: Search leads by tags
   - Filtering: Search leads by campaign name/IDs
@@ -810,6 +812,53 @@ mutation {
   }
 }
 ```
+
+### Setting an Opportunity's state (Pending, Archived, Active)
+
+Use `setOpportunityState` to move an opportunity between Pending, Archived, and Active. It takes the opportunity's ID and the state as a lowercase string: `"pending"`, `"archived"`, or `"active"`.
+
+```graphql
+mutation {
+  setOpportunityState(
+    input: {
+      opportunityId: "opportunity_xxx"
+      state: "pending" # or "archived", or "active"
+    }
+  ) {
+    opportunity {
+      id
+      state
+    }
+  }
+}
+```
+
+> [!NOTE]
+>
+> Archiving an opportunity only hides it from the Inbox. The lead's follow-ups in the campaign continue. To stop them, use `cancelLeadsFromCampaign` (see Canceling Journeys above).
+
+### Snoozing an Opportunity
+
+Use `snoozeOpportunity` to snooze an opportunity until a specific date and time. It takes the opportunity's ID and the date and time in ISO 8601 format.
+
+```graphql
+mutation {
+  snoozeOpportunity(
+    input: {
+      opportunityId: "opportunity_xxx"
+      snoozeUntil: "2027-01-15T09:00:00Z"
+    }
+  ) {
+    opportunity {
+      id
+      state
+      snoozedUntil
+    }
+  }
+}
+```
+
+Setting the opportunity back to Active with `setOpportunityState` clears the snooze.
 
 ### Moving to the next page
 
