@@ -858,7 +858,7 @@ mutation {
 }
 ```
 
-Setting the opportunity back to Active with `setOpportunityState` clears the snooze.
+Moving an opportunity from Pending back to Active clears its snooze. To remove a snooze from an active opportunity, call `snoozeOpportunity` with `snoozeUntil: null`.
 
 ### Moving to the next page
 
