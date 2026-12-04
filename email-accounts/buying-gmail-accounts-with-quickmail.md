@@ -81,6 +81,8 @@ Each package costs **$40** and allows you to add up to **10 email accounts**.
 
 **Step 4.** Fill in the first name and last name → add a username → upload an avatar (optional). To add more email accounts, click **+ Email**. Otherwise, click **Continue**.
 
+**Note:** The avatar update isn't instant. The new image is sent to Google first, and QuickMail then picks up the updated avatar, so it can take a little while to show on the Emails tab. It may appear in Gmail before it appears in QuickMail. This is expected and doesn't mean the upload failed.
+
 **Important:** Users can add a maximum of 3 email accounts per domain. Once your order is complete and the domain has been set up, it's no longer possible to add more email accounts under that domain.
 
 ![screenshot](../images/004_file-pmtdXS7WKf.png)
