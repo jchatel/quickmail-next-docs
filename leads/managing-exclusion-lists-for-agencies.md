@@ -10,6 +10,8 @@
 
 - How to add email addresses to the agency exclusion list?
 
+- How to add LinkedIn accounts to the agency exclusion list?
+
 - How to automatically add leads to the exclusion list if they unsubscribe from a workspace?
 
 - How to automatically add a domain to the exclusion list if a lead unsubscribes from a workspace?
@@ -32,35 +34,51 @@ Keeping an exclusion list helps you:
 
 ## How Does It Work?
 
-If a domain or email address is added to the agency exclusion list, it cannot be contacted from any workspace under the agency. If a lead using an excluded address or domain is added to a campaign, they will be automatically skipped.
+If a domain, email address, or LinkedIn account is added to the agency exclusion list, it cannot be contacted from any workspace under the agency. If a lead using an excluded address, domain, or LinkedIn account is added to a campaign, they will be automatically skipped.
 
 If only an email address is excluded, other leads from the same domain can still be contacted. If a domain is excluded, all leads using that domain will be blocked.
 
 ## How to Add Domains to the Agency Exclusion List?
 
-Go to the Agency Dashboard → **Exclude** tab.
+Click the **Settings** icon at the bottom of the left sidebar, then click **Exclude**.
 
-![screenshot](../images/000_file-1nvvhCeqwz.png)
+![Settings icon in the left sidebar and the Exclude page](../images/exclusion-01-settings-exclude.png)
 
-Click **Domain** → **Add Domains**.
+In the **Domains** tab, click **+ Domain**.
+
+![Domains tab and the + Domain button on the Exclude page](../images/exclusion-02-domains-tab-add-button.png)
 
 **Important:** Do not include `www` before the domain, as it will be interpreted as a subdomain.
 
-![screenshot](../images/001_file-a4H2QQABzc.png)
+You can add multiple domains at once — enter one domain per line, then click **Add**.
 
-You can add multiple domains at once — enter one domain per line.
-
-![screenshot](../images/002_file-QaN9ODbQwJ.png)
+![Add domains to the exclusion list window with one domain per line](../images/exclusion-03-add-domains-modal.png)
 
 ## How to Add Email Addresses to the Agency Exclusion List?
 
-From the same page, go to the **Emails** tab → add addresses, one per line → click **Add**.
+From the same page, open the **Email addresses** tab and click **+ Email**.
 
-![screenshot](../images/003_file-joWYQ19ODO.png)
+![Email addresses tab and the + Email button on the Exclude page](../images/exclusion-04-email-addresses-tab-add-button.png)
 
-![screenshot](../images/004_file-ZMyHzyboHe.png)
+Enter one email address per line, then click **Add**.
 
-All added domains and email addresses will show who added them and when. If entries were added via automation, the source will also be displayed.
+![Add emails to the exclusion list window with one email address per line](../images/exclusion-05-add-emails-modal.png)
+
+## How to Add LinkedIn Accounts to the Agency Exclusion List?
+
+From the same page, open the **LinkedIn accounts** tab and click **+ LinkedIn**.
+
+![LinkedIn accounts tab and the + LinkedIn button on the Exclude page](../images/exclusion-06-linkedin-tab-add-button.png)
+
+Enter one LinkedIn username or public profile URL per line, then click **Add**. For example, `https://www.linkedin.com/in/johndoe` or just `johndoe`.
+
+![Add LinkedIn accounts to the exclusion list window with one username or profile URL per line](../images/exclusion-07-add-linkedin-modal.png)
+
+**Note:** Profile URLs are saved as the username. For example, `https://www.linkedin.com/in/test` is shown in the list as `test`.
+
+![Excluded LinkedIn accounts listed by username](../images/exclusion-08-linkedin-list.png)
+
+All added domains, email addresses, and LinkedIn accounts will show who added them and when. If entries were added via automation, the source will also be displayed.
 
 **Source types and what they mean:**
 
