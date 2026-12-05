@@ -40,7 +40,7 @@ If only an email address is excluded, other leads from the same domain can still
 
 ## How to Add Domains to the Agency Exclusion List?
 
-Click the **Settings** icon at the bottom of the left sidebar, then click **Exclude**.
+On the Agency Dashboard click the **Settings** icon at the bottom of the left sidebar, then click **Exclude**.
 
 ![Settings icon in the left sidebar and the Exclude page](../images/exclusion-01-settings-exclude.png)
 
@@ -78,7 +78,7 @@ Enter one LinkedIn username or public profile URL per line, then click **Add**. 
 
 ![Excluded LinkedIn accounts listed by username](../images/exclusion-08-linkedin-list.png)
 
-All added domains, email addresses, and LinkedIn accounts will show who added them and when. If entries were added via automation, the source will also be displayed.
+All added domains, email addresses, and LinkedIn accounts will show who added them and when.
 
 **Source types and what they mean:**
 
