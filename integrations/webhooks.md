@@ -59,15 +59,12 @@ Click **Continue** again → copy the webhook endpoint URL.
 
 ### Step 2: Add the Webhook Endpoint URL to QuickMail
 
-Go to the Organization Dashboard by clicking the organization name in the upper left corner of the workspace.
+1. From the Agency dashboard, click the **Settings** icon at the bottom of the left sidebar. The **General** tab opens.
+2. Scroll to the **Webhook** section and paste the webhook endpoint URL into **Endpoint URL**.
 
-![screenshot](../images/003_file-c0z3HaNc0J.png)
+![Settings icon in the sidebar and the Webhook section with the Endpoint URL field](../images/webhooks-01-settings-webhook.png)
 
-**Note:** If you don't see the option to access the Organization Dashboard, it means your account isn't on the Agency plan. To use webhooks, you'll need to upgrade to the $299/month Agency plan.
-
-Go to the **Settings** tab → **Webhooks** → paste the webhook endpoint URL.
-
-![screenshot](../images/004_file-r8JZJklMyc.png)
+**Note:** If you don't see the option to access the Agency dashboard, it means your account isn't on the Agency plan. To use webhooks, you'll need to upgrade to the $299/month Agency plan.
 
 ### Step 3: Enable Webhooks
 
@@ -143,4 +140,3 @@ For example: ``` https://myendpoint.com/webhook?token=yoursecret ```
 **What happens if my endpoint is down or returns an error?**
 
 QuickMail retries failed webhooks [number of retries and time period]. If the webhook keeps failing after these retries, we'll pause it and notify you by email. A paused webhook stays paused until you fix the issue and turn it back on by removing and adding the endpoint URL again in your Organization Settings.
-
