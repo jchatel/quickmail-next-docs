@@ -20,7 +20,7 @@ On the Agency Dashboard, click the **Settings** icon at the bottom of the left s
 
 ![Settings icon in the left sidebar and the agency icon next to Agency Name](../images/agency-icon-01-settings-general.png)
 
-In the **Organization Icon** window:
+In the **Agency Icon** window:
 
 1. Pick a color from the color row. Use the color wheel on the right for a custom color.
 
@@ -38,7 +38,7 @@ The icon appears in the top-left corner of the Agency Dashboard. Click it to ope
 
 ## How to Remove the Icon?
 
-Open the **Organization Icon** window as described above and click **Clear**.
+Open the **Agency Icon** window as described above and click **Clear**.
 
 ## Related Articles
 
