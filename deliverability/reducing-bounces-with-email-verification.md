@@ -26,7 +26,7 @@
 
 - Troubleshooting: If I re-run the email verification on verified leads, will it work?
 
-- Troubleshooting: What happens if I ran out of email verification credits? 
+- Troubleshooting: What happens if I ran out of email verification credits?
 
 
 # What is Email Verification used for?
@@ -78,17 +78,17 @@ To setup email verification, QuickMail verification credits must be purchased or
 
 ## Option 1: QuickMail Verification Credits
 
-For single workspaces:** To purchase email verification, go to Settings → integrations → buy email QuickMail credits.
+**For single workspaces:** To purchase email verification, go to Settings → integrations → buy email QuickMail credits.
 
 ![screenshot](../images/000_file-lZjNkyGGyS.png)
 
-**For Agencies: **Users can purchase Email Verification credits in the agency dashboard settings
+**For Agencies:** Users can purchase Email Verification credits in the agency dashboard settings
 
-![screenshot](../images/001_file-eEWwDlPz0P.png)
+![screenshot](../images/verification-credits-new-ui.png)
 
 **Note:** It costs $10 per 1,000 QuickMail verification credits. It's billed one-time
 
-Once email verification credits are purchased, the number of available credits will show up under Settings → Integrations →  Email Verification
+Once email verification credits are purchased, the number of available credits will show up under Settings → Integrations → Email Verification
 
 ![screenshot](../images/002_file-l0HeAoOfmD.png)
 
@@ -124,7 +124,7 @@ Once the external email verification provider has been setup, it will show the a
 
 ## Step #1: Enable Email Verification in the Campaign
 
-Once an email verification provider has been setup, go to your preferred campaign → Click on the three vertical dots at the upper right hand corner → Settings →Adding leads tab →  Toggle Verify Emails →  Select Email Verification Provider
+Once an email verification provider has been setup, go to your preferred campaign → Click on the three vertical dots at the upper right hand corner → Settings → Adding leads tab → Toggle Verify Emails → Select Email Verification Provider
 
 ![screenshot](../images/006_file-lni7VBCS4V.png)
 
@@ -220,7 +220,7 @@ To re-verifying leads, delete them from the workspace and re-add them.
 
 Note that that will delete their historical data.
 
-## Troubleshooting: What happens if I ran out of email verification credits? 
+## Troubleshooting: What happens if I ran out of email verification credits?
 
 Currently, there are no email notifications sent when your email verification credits are running low or have been exhausted.
 
