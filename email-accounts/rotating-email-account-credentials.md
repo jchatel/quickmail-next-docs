@@ -12,6 +12,8 @@
 
 - How to re-authenticate email accounts?
 
+- How to rotate custom SMTP/IMAP accounts?
+
 ## Why Rotate Credentials?
 
 Rotating credentials refreshes the access QuickMail has to Gmail and Outlook email accounts. It takes two steps: revoke the permissions, then re-authenticate each email account.
@@ -22,7 +24,7 @@ Rotating credentials refreshes the access QuickMail has to Gmail and Outlook ema
 
 - The email accounts and their campaign settings are kept.
 
-- Custom SMTP/IMAP accounts are skipped. Only Gmail and Outlook accounts are affected.
+- Custom SMTP/IMAP accounts are skipped. Only Gmail and Outlook accounts are affected. Custom accounts must be rotated manually (see below).
 
 - Google permissions are also revoked, which may disconnect other QuickMail connections using the same Google account.
 
@@ -30,15 +32,13 @@ Rotating credentials refreshes the access QuickMail has to Gmail and Outlook ema
 
 - Re-authentication for Gmail and Outlook must be done individually. There is no option to re-authenticate multiple accounts in bulk.
 
-- Once a disconnected email account is re-authenticated, all pending emails will be sent immediately.
-
 ## How to Rotate Credentials from the Agency?
 
 ### Revoke multiple email accounts
 
 **Step 1.** Go to **Workspaces** → open a workspace → **Emails**.
 
-**Step 2.** Tick the checkbox of each email account to rotate (1), or the checkbox at the top of the list to select all.
+**Step 2.** Tick the checkbox of each email account to rotate (1), or the checkbox at the top of the list and select all.
 
 **Step 3.** Click the three-dot menu (2) in the toolbar → **Revoke permissions** (3).
 
@@ -68,7 +68,7 @@ Once revoked, a warning icon (1) appears on the sending and receiving tabs of th
 
 **Step 1.** Inside the workspace, go to **Emails**.
 
-**Step 2.** Tick the checkbox of each email account to rotate (1), or the checkbox at the top of the list to select all.
+**Step 2.** Tick the checkbox of each email account to rotate (1), or the checkbox at the top of the list and select all.
 
 **Step 3.** Click the three-dot menu (2) in the toolbar → **Revoke permissions** (3).
 
@@ -103,3 +103,15 @@ Once revoked, a warning icon (1) appears on the sending and receiving tabs. The 
 **Step 3.** Repeat for each email account.
 
 **Note:** Sending, receiving, and warm-up resume once authorization is granted again. For more detail, see [Re-authenticating Email Accounts](https://help.quickmail.com/email-accounts/re-authenticating-email-accounts/).
+
+## How to Rotate Custom SMTP/IMAP Accounts?
+
+Custom SMTP/IMAP accounts are skipped when permissions are revoked, so they must be rotated manually.
+
+**Step 1.** Change the password (or other credentials) for the email account with the email provider.
+
+**Step 2.** In QuickMail, go to **Emails** → click on the email account and update the SMTP/IMAP credentials with the new ones.
+
+**Step 3.** Repeat for each custom email account.
+
+**Note:** For more detail on custom email accounts, see [Re-authenticating Email Accounts](https://help.quickmail.com/email-accounts/re-authenticating-email-accounts/).
