@@ -1,5 +1,7 @@
 # Rotating Email Account Credentials
 
+This article shows how to rotate the credentials of your **email accounts**. Google Drive connections and API keys are rotated differently. See [Managing Google Drives](https://help.quickmail.com/integrations/managing-google-drives/) and [Rotating an API Key](https://help.quickmail.com/integrations/rotating-an-api-key/).
+
 **In this article:**
 
 - Why rotate credentials?
@@ -14,19 +16,25 @@
 
 - How to rotate custom SMTP/IMAP accounts?
 
+- How to rotate Google Drive connections and API keys?
+
 ## Why Rotate Credentials?
 
-Rotating credentials refreshes the access QuickMail has to Gmail and Outlook email accounts. It takes two steps: revoke the permissions, then re-authenticate each email account.
+Rotating credentials refreshes the access QuickMail has to your email accounts.
+
+- **Gmail and Outlook accounts:** it takes two steps. Revoke the permissions, then [re-authenticate](https://help.quickmail.com/email-accounts/re-authenticating-email-accounts/) each email account.
+
+- **Custom SMTP/IMAP accounts:** to rotate, change the password with your email provider, then update it in QuickMail. For the steps, see the **Custom Email Accounts** section of [Re-authenticating Email Accounts](https://help.quickmail.com/email-accounts/re-authenticating-email-accounts/).
 
 ## What Happens When Permissions Are Revoked?
 
-- Sending, receiving, and warm-up stop for the selected email accounts until authorization is re-granted.
+- Sending, receiving, and warm-up stop for the selected Gmail or Outlook accounts until authorization is re-granted.
 
 - The email accounts and their campaign settings are kept.
 
-- Custom SMTP/IMAP accounts are skipped. Only Gmail and Outlook accounts are affected. Custom accounts must be rotated manually (see below).
-
 - Google permissions are also revoked, which may disconnect other QuickMail connections using the same Google account.
+
+- If you select several email accounts at once, only the Gmail and Outlook accounts are revoked. Custom SMTP/IMAP accounts in your selection are not changed and keep working, because they have no permissions to revoke.
 
 **IMPORTANT NOTES:**
 
@@ -106,7 +114,7 @@ Once revoked, a warning icon (1) appears on the sending and receiving tabs. The 
 
 ## How to Rotate Custom SMTP/IMAP Accounts?
 
-Custom SMTP/IMAP accounts are skipped when permissions are revoked, so they must be rotated manually.
+Custom SMTP/IMAP accounts have no **Revoke permissions** option. To rotate them, you only need to change the password with your email provider and update it in QuickMail.
 
 **Step 1.** Change the password (or other credentials) for the email account with the email provider.
 
@@ -115,3 +123,15 @@ Custom SMTP/IMAP accounts are skipped when permissions are revoked, so they must
 **Step 3.** Repeat for each custom email account.
 
 **Note:** For more detail on custom email accounts, see [Re-authenticating Email Accounts](https://help.quickmail.com/email-accounts/re-authenticating-email-accounts/).
+
+## How to Rotate Google Drive Connections and API Keys?
+
+### Google Drive
+
+In the agency **Settings** → **Google Drives**, click the drive → three-dot menu → **Revoke permissions**. The drive and its auto-import settings are kept, but imports stop until you re-authenticate with **Continue with Google**. As with email accounts, Google permissions are also revoked, which may disconnect other QuickMail connections using the same Google account.
+
+Use **Revoke permissions** instead of **Delete**, because deleting a drive also deletes its auto-imports. For the full steps, see [Managing Google Drives](https://help.quickmail.com/integrations/managing-google-drives/).
+
+### API keys
+
+In the agency **Settings** → **API keys**, click the key → three-dot menu → **Rotate credentials**. QuickMail generates a new key and the current key stops working immediately, so update your integrations right away. Client access and other settings stay the same. For the full steps, see [Rotating an API Key](https://help.quickmail.com/integrations/rotating-an-api-key/).
