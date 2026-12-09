@@ -9,19 +9,19 @@ Rotating an API key generates a new key value for an existing key. Use it when a
 1. From the Agency dashboard, click the **Settings** icon at the bottom of the left sidebar. The **General** tab opens.
 2. Scroll to the **API keys** section and click the key you want to rotate. Its settings open on the right.
 
-![API keys list with the key to rotate](../images/rotate-api-key-01-list.png)
+![API keys list with the key to rotate](../images/api-key-01-list.png)
 
 3. Click the **⋮** menu at the top right of the panel and choose **Rotate credentials**.
 
-![API key panel with the menu open and Rotate credentials option](../images/rotate-api-key-02-menu.png)
+![API key panel with the menu open and Rotate credentials option](../images/api-key-02-menu.png)
 
 4. In the **Rotate API key credentials** window, click **Rotate credentials** to confirm.
 
-![Rotate API key credentials confirmation window](../images/rotate-api-key-03-confirm.png)
+![Rotate API key credentials confirmation window](../images/api-key-03-rotate-dialog.png)
 
 The new key now shows in the **API key** field. Copy it and update your integrations.
 
-![API key panel showing the new key](../images/rotate-api-key-04-new-key.png)
+![API key panel showing the new key](../images/api-key-04-rotated.png)
 
 ## What Stays the Same
 
