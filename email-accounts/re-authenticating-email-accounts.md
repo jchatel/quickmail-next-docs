@@ -2,6 +2,8 @@
 
 QuickMail may lose access to your email account due to changes in the account's security settings, account cancellation, or a security check by the email provider. When this happens, no emails will be sent from the affected account, and replies and bounces will not be detected until the account is re-authenticated.
 
+**Important: Inboxes purchased through QuickMail.** These inboxes are managed by QuickMail and should not be reconnected manually. If one shows a warning, contact support with the email address and QuickMail will restore it. The steps below apply only to email accounts you connected yourself.
+
 **In this article:**
 
 - How to know if an email account lost authentication?
@@ -27,6 +29,8 @@ A red indicator will also appear in the left-side navigation under **Email**, an
 ![screenshot](../images/001_file-fG6KXMrQh4.png)
 
 ## How to Re-authenticate Email Accounts?
+
+**Important:** This section applies only to email accounts you connected yourself. Do not re-authenticate inboxes purchased through QuickMail. Contact support instead.
 
 **Note:** Once a disconnected email account is re-authenticated, all pending emails will be sent immediately.
 
@@ -81,6 +85,8 @@ Check the box **Update inbox if it exists**.
 An import report will be sent to your email showing the status of each account. The red warning icon will no longer appear once the accounts have been successfully re-authenticated.
 
 ## Troubleshooting: If a different email account is being logged in automatically or the login keeps looping back to the wrong account
+
+This applies only to email accounts you connected yourself, not to inboxes purchased through QuickMail.
 
 If you are trying to reconnect multiple email accounts and the process keeps sending you back to the first email account, the problem is usually caused by your browser session, not by QuickMail.
 
