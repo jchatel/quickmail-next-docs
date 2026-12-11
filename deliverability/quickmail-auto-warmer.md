@@ -151,18 +151,29 @@ This works in two places:
 - **Agency view:** **Workspaces** → open a workspace → **Emails** tab
 - **Workspace view:** **Emails** in the workspace sidebar
 
-1. Open the **Emails** tab, from the agency view or inside a workspace.
-2. Select the email accounts (1).
-3. Click the three-dot menu (2) → **Set imaginary company name** (3) or **Set imaginary product name** (4).
+1. Select the email accounts.
+2. Click the three-dot menu.
+3. Click **Set imaginary company name**
+4. or **Set imaginary product name**.
 
-![Bulk actions menu in the agency view](../images/Bulk_names_menu_annotated.png)
+![Bulk actions menu in the agency view](../images/Bulk%20names%20menu%20annotated.png)
 
-![Bulk actions menu in the workspace view](../images/Bulk_names_workspace_menu_annotated.png)
+From inside the workspace, simply head over to the **Emails** tab:
 
-4. Type the name in the field (1) and click **Confirm** (2).
+![Bulk actions menu in the workspace view](../images/Bulk%20names%20workspace%20menu%20annotated.png)
 
-![Set imaginary company name](../images/Bulk_company_name_dialog_annotated.png)
+A dialog opens for the name.
 
-![Set imaginary product name](../images/Bulk_product_name_dialog_annotated.png)
+1. Type the company name in the field.
+2. Click **Confirm**.
 
-**Note:** Avoid existing brands (for example, Sony or iPhone). Leaving the field blank uses the default from your settings.
+![Set imaginary company name](../images/Bulk%20company%20name%20dialog%20annotated.png)
+
+The product name works the same way.
+
+1. Type the product name in the field.
+2. Click **Confirm**.
+
+![Set imaginary product name](../images/Bulk%20product%20name%20dialog%20annotated.png)
+
+**Note:** Avoid existing brands (for example, Sony or iPhone). Leaving the field blank uses the default from the Account settings.
