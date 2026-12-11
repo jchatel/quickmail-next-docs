@@ -140,7 +140,7 @@ Go to **Email** → click on an email account to open the quick view → go to t
 
 Auto-Warmer emails are automatically archived by default. However, if they are being forwarded to another email address that QuickMail does not have access to, you can set up a filter in that email address to automatically archive incoming Auto-Warmer emails.
 
-You can use the **imaginary company** and **product name** fields in your email account settings in QuickMail to create rules that automatically archive emails when those identifiers are detected. You can update these values in QuickMail at any time to make the filters more unique. [Here's how to set them for several email accounts at once](#how-to-set-imaginary-company-and-product-names-in-bulk).
+You can use the **imaginary company** and **product name** fields in your email account settings in QuickMail to create rules that automatically archive emails when those identifiers are detected. You can update these values in QuickMail at any time to make the filters more unique.
 
 ## How to Set Imaginary Company and Product Names in Bulk?
 
