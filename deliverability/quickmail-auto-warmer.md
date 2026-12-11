@@ -18,6 +18,7 @@ QuickMail's built-in Auto-Warmer is available for all types of email accounts, w
 - Should I turn off Auto-Warmer once I start sending outreach?
 - How to turn off Auto-Warmer
 - How to stop Auto-Warmer emails from cluttering your inbox?
+- How to set imaginary company and product names in bulk?
 
 ## Why Use Auto-Warmer?
 
@@ -139,4 +140,29 @@ Go to **Email** → click on an email account to open the quick view → go to t
 
 Auto-Warmer emails are automatically archived by default. However, if they are being forwarded to another email address that QuickMail does not have access to, you can set up a filter in that email address to automatically archive incoming Auto-Warmer emails.
 
-You can use the **imaginary company** and **product name** fields in your email account settings in QuickMail to create rules that automatically archive emails when those identifiers are detected. You can update these values in QuickMail at any time to make the filters more unique.
+You can use the **imaginary company** and **product name** fields in your email account settings in QuickMail to create rules that automatically archive emails when those identifiers are detected. You can update these values in QuickMail at any time to make the filters more unique. [Here's how to set them for several email accounts at once](#how-to-set-imaginary-company-and-product-names-in-bulk).
+
+## How to Set Imaginary Company and Product Names in Bulk?
+
+Instead of editing each email account one by one, the imaginary company and product names can be set for several email accounts at once. The names are used to generate the content of Auto-Warmer emails.
+
+This works in two places:
+
+- **Agency view:** **Workspaces** → open a workspace → **Emails** tab
+- **Workspace view:** **Emails** in the workspace sidebar
+
+1. Open the **Emails** tab, from the agency view or inside a workspace.
+2. Select the email accounts (1).
+3. Click the three-dot menu (2) → **Set imaginary company name** (3) or **Set imaginary product name** (4).
+
+![Bulk actions menu in the agency view](../images/auto-warmer-bulk-names-menu.png)
+
+![Bulk actions menu in the workspace view](../images/auto-warmer-bulk-names-workspace.png)
+
+4. Type the name in the field (1) and click **Confirm** (2).
+
+![Set imaginary company name](../images/auto-warmer-bulk-company-name.png)
+
+![Set imaginary product name](../images/auto-warmer-bulk-product-name.png)
+
+**Note:** Avoid existing brands (for example, Sony or iPhone). Leaving the field blank uses the default from your settings.
