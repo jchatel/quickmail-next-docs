@@ -155,14 +155,14 @@ This works in two places:
 2. Select the email accounts (1).
 3. Click the three-dot menu (2) → **Set imaginary company name** (3) or **Set imaginary product name** (4).
 
-![Bulk actions menu in the agency view](../images/auto-warmer-bulk-names-menu.png)
+![Bulk actions menu in the agency view](../images/Bulk_names_menu_annotated.png)
 
-![Bulk actions menu in the workspace view](../images/auto-warmer-bulk-names-workspace.png)
+![Bulk actions menu in the workspace view](../images/Bulk_names_workspace_menu_annotated.png)
 
 4. Type the name in the field (1) and click **Confirm** (2).
 
-![Set imaginary company name](../images/auto-warmer-bulk-company-name.png)
+![Set imaginary company name](../images/Bulk_company_name_dialog_annotated.png)
 
-![Set imaginary product name](../images/auto-warmer-bulk-product-name.png)
+![Set imaginary product name](../images/Bulk_product_name_dialog_annotated.png)
 
 **Note:** Avoid existing brands (for example, Sony or iPhone). Leaving the field blank uses the default from your settings.
