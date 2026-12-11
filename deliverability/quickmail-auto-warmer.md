@@ -18,6 +18,7 @@ QuickMail's built-in Auto-Warmer is available for all types of email accounts, w
 - Should I turn off Auto-Warmer once I start sending outreach?
 - How to turn off Auto-Warmer
 - How to stop Auto-Warmer emails from cluttering your inbox?
+- How to set imaginary company and product names in bulk?
 
 ## Why Use Auto-Warmer?
 
@@ -95,6 +96,8 @@ Go to **Email** → click on an email account to open the quick view → go to t
 
 <img width="1099" height="717" alt="image" src="https://github.com/user-attachments/assets/00f87095-07bb-4377-bc5a-db187a0859d4" />
 
+**Note:** The fire icon in the **Email** list also shows scores for each email account. [Here's what the two numbers mean](https://help.quickmail.com/deliverability/deliverability-index/).
+
 ## How Many Auto-Warmer Emails Can I Send?
 
 The maximum number of Auto-Warmer emails an email account can send per day is currently 5.
@@ -137,4 +140,40 @@ Go to **Email** → click on an email account to open the quick view → go to t
 
 Auto-Warmer emails are automatically archived by default. However, if they are being forwarded to another email address that QuickMail does not have access to, you can set up a filter in that email address to automatically archive incoming Auto-Warmer emails.
 
-You can use the **imaginary company** and **product name** fields in your email account settings in QuickMail to create rules that automatically archive emails when those identifiers are detected. You can update these values in QuickMail at any time to make the filters more unique.
+You can use the **imaginary company** and **product name** fields in your email account settings in QuickMail to create rules that automatically archive emails when those identifiers are detected. You can update these values in QuickMail at any time to make the filters more unique. [Here's how to set them for several email accounts at once](#how-to-set-imaginary-company-and-product-names-in-bulk).
+
+## How to Set Imaginary Company and Product Names in Bulk?
+
+Instead of editing each email account one by one, the imaginary company and product names can be set for several email accounts at once. The names are used to generate the content of Auto-Warmer emails.
+
+This works in two places:
+
+- **Agency view:** **Workspaces** → open a workspace → **Emails** tab
+- **Workspace view:** **Emails** in the workspace sidebar
+
+1. Select the email accounts.
+2. Click the three-dot menu.
+3. Click **Set imaginary company name**
+4. or **Set imaginary product name**.
+
+![Bulk actions menu in the agency view](../images/auto-warmer-bulk-names-menu.png)
+
+The menu looks the same in the workspace view:
+
+![Bulk actions menu in the workspace view](../images/auto-warmer-bulk-names-workspace.png)
+
+A dialog opens for the name.
+
+1. Type the company name in the field.
+2. Click **Confirm**.
+
+![Set imaginary company name](../images/auto-warmer-bulk-company-name.png)
+
+The product name works the same way.
+
+1. Type the product name in the field.
+2. Click **Confirm**.
+
+![Set imaginary product name](../images/auto-warmer-bulk-product-name.png)
+
+**Note:** Avoid existing brands (for example, Sony or iPhone). Leaving the field blank uses the default from your settings.

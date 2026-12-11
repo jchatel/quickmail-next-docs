@@ -20,4 +20,17 @@ To adjust the deliverability index threshold, go to Settings → General → Und
 
 ## What does the fire icon mean?
 
-The fire icon means the email account is currently being warmed up. If you bought the account from QuickMail, the warm-up happens in QuickMail. If you bought it elsewhere, the warm-up happens in Mailflow. The icon also shows the email account's autowarmer score.
+The fire icon means the email account is currently being warmed up with [QuickMail's Auto-Warmer](https://help.quickmail.com/deliverability/quickmail-auto-warmer/). The icon also shows the email account's autowarmer score.
+
+## Why Are There Two Numbers Next to the Fire Icon?
+
+In the **Emails** list, each email account shows two numbers next to the fire icon:
+
+1. **QuickMail confidence score:** shown when you hover over the fire icon. This is the autowarmer score of the email account.
+2. **Deliverability index:** the number next to the fire icon. This is calculated from the autowarmer score and the open rate.
+
+![Two scores next to the fire icon](../images/deliverability-index-confidence-score.png)
+
+Because the deliverability index also takes the open rate into account, the two numbers can differ. In the example above, the autowarmer score is 87 and the deliverability index is 88.
+
+**Note:** The deliverability index is the number compared against the [threshold](#how-to-adjust-the-deliverability-index-threshold).
