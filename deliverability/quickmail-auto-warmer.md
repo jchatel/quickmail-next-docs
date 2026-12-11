@@ -156,24 +156,24 @@ This works in two places:
 3. Click **Set imaginary company name**
 4. or **Set imaginary product name**.
 
-![Bulk actions menu in the agency view](../images/Bulk%20names%20menu%20annotated.png)
+![Bulk actions menu in the agency view](../images/auto-warmer-bulk-names-menu.png)
 
-From inside the workspace, simply head over to the **Emails** tab:
+The menu looks the same in the workspace view:
 
-![Bulk actions menu in the workspace view](../images/Bulk%20names%20workspace%20menu%20annotated.png)
+![Bulk actions menu in the workspace view](../images/auto-warmer-bulk-names-workspace.png)
 
 A dialog opens for the name.
 
 1. Type the company name in the field.
 2. Click **Confirm**.
 
-![Set imaginary company name](../images/Bulk%20company%20name%20dialog%20annotated.png)
+![Set imaginary company name](../images/auto-warmer-bulk-company-name.png)
 
 The product name works the same way.
 
 1. Type the product name in the field.
 2. Click **Confirm**.
 
-![Set imaginary product name](../images/Bulk%20product%20name%20dialog%20annotated.png)
+![Set imaginary product name](../images/auto-warmer-bulk-product-name.png)
 
-**Note:** Avoid existing brands (for example, Sony or iPhone). Leaving the field blank uses the default from the Account settings.
+**Note:** Avoid existing brands (for example, Sony or iPhone). Leaving the field blank uses the default from your settings.
