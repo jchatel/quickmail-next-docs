@@ -33,4 +33,4 @@ In the **Emails** list, each email account shows two numbers next to the fire ic
 
 Because the deliverability index also takes the open rate into account, the two numbers can differ. In the example above, the autowarmer score is 87 and the deliverability index is 88.
 
-**Note:** The deliverability index is the number compared against the [threshold](#how-to-adjust-the-deliverability-index-threshold).
+**Note:** The deliverability index is the number compared against the threshold.
