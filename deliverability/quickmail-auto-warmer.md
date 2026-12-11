@@ -95,6 +95,8 @@ Go to **Email** → click on an email account to open the quick view → go to t
 
 <img width="1099" height="717" alt="image" src="https://github.com/user-attachments/assets/00f87095-07bb-4377-bc5a-db187a0859d4" />
 
+**Note:** The fire icon in the **Email** list also shows scores for each email account. [Here's what the two numbers mean](https://help.quickmail.com/deliverability/deliverability-index/).
+
 ## How Many Auto-Warmer Emails Can I Send?
 
 The maximum number of Auto-Warmer emails an email account can send per day is currently 5.
