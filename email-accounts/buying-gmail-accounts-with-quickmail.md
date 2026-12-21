@@ -104,7 +104,7 @@ Note that domains are non-refundable and non-transferrable
 
 ![screenshot](../images/007_file-LzD2XGvVrF.png)
 
-**Step 8.** After payment, the email accounts will automatically appear in the **Emails** page within 48 hours and will be ready for use.
+**Step 8.** After payment, the email accounts will automatically appear in the **Emails** page within 24 hours and will be ready for use.
 
 **Note:** Domains purchased with QuickMail have a ★ icon on their thumbnail. Email accounts in Stealth Mode display a detective icon next to "Google."
 
