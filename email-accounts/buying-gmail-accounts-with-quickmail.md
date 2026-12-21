@@ -22,7 +22,7 @@
 - **Create new Google inboxes in just a few clicks** — No manual setup needed. Each email account is automatically added to your QuickMail workspace.
 - **Skip the technical headaches** — QuickMail automatically configures DNS records (SPF, DKIM, DMARC) and custom tracking domains for optimal deliverability.
 - **Built-in Stealth Mode** — Email accounts purchased through QuickMail include Stealth Mode. This feature connects each account through its own Gmail API, so Gmail recognizes the emails as being sent directly by the account owner rather than through a third-party platform. This reduces the risk of Gmail flagging the sending activity and can help improve deliverability. With Stealth Mode, you can start sending emails from day one instead of waiting two weeks—just begin with a low daily volume and increase it gradually.
-- **Premium Auto-Warmer** — QuickMail's Auto-Warmer is currently only available for email accounts purchased with QuickMail. It generates realistic email exchanges within a trusted group of high-deliverability accounts, helping your emails land in the inbox more consistently.
+- **Premium Auto-Warmer** — QuickMail's Auto-Warmer generates realistic email exchanges within a trusted group of high-deliverability accounts, helping your emails land in the inbox more consistently.
 - **Lower monthly cost** — Gmail email accounts with QuickMail cost $4/month per email account, significantly less than buying directly from Google Workspace or other providers.
 
 **Important:** Domains purchased with QuickMail are valid for one year. They are **non-refundable** and **non-transferable**.
@@ -178,11 +178,9 @@ No. Domain creation is fully automated, which means DNS records cannot be change
 
 ## Does Auto-Warmer Come with It?
 
-Yes. Auto-warmer is available only on Gmail emails purchased with QuickMail.
+Yes. Auto-warmer is available.
 
 You can find it by going to **Emails** → click the email → find the **auto-warmer** tab.
-
-Emails not purchased with QuickMail don't have the auto-warmer tab. For those, you'll need to warm them up using [Mailflow.io](https://help.quickmail.com/deliverability/auto-warmer-for-non-quickmail-inboxes/) instead.
 
 ## How to update my email account avatar?
 
