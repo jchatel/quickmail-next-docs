@@ -32,11 +32,9 @@ Fore more info, check out [Reducing Bounces with Email Verification](https://hel
 
 Warming up new email accounts is crucial for building reputation and improving deliverability. While there’s no strict timeline, we recommend a warm-up period of at least two weeks.
 
-Auto-warmer is back in QuickMail, but it's only currently available to inboxes purchased from us.
+Auto-warmer is back in QuickMail, here's how it works: [QuickMail Autowarmer](https://help.quickmail.com/deliverability/quickmail-auto-warmer/)
 
-Here's how it works: [QuickMail Autowarmer](https://help.quickmail.com/deliverability/quickmail-auto-warmer/)
-
-In the meantime, users can also warm up for free at Mailflow.io. To get started, sign up for an account at [Mailflow.io](http://Mailflow.io) and follow this guide: [How does Mailflow's auto-warmer work?](https://help.quickmail.com/deliverability/auto-warmer-for-non-quickmail-inboxes/)
+Users can also warm up for free at Mailflow.io. To get started, sign up for an account at [Mailflow.io](http://Mailflow.io) and follow this guide: [How does Mailflow's auto-warmer work?](https://help.quickmail.com/deliverability/auto-warmer-for-non-quickmail-inboxes/)
 
 If you have a paid subscription with QuickMail, reach out to us to increase your daily auto-warmer limits.
 
