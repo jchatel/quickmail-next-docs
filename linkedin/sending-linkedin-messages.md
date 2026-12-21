@@ -1,7 +1,5 @@
 # Sending LinkedIn Messages 💬
 
-💡 You can add unlimited LinkedIn accounts on every plan.
-
 **In this Article:**
 
 - How does sending LinkedIn Messages work
