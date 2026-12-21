@@ -16,7 +16,7 @@
 
 ## Why Delete Leads Permanently?
 
-All accounts have a lead limit based on their plan — 10,000 for Basic, 50,000 for Pro, and 100,000 for Expert.
+All accounts have a lead limit based on their plan. On the current plans it's 1,000 for Starter, 25,000 for Growth and 100,000 for Agency. Grandfathered plans keep their original limits: 10,000 for Basic, 50,000 for Pro and 100,000 for Expert.
 
 When you reach your lead limit, you can permanently delete leads to make room for new ones. Permanently deleting leads also helps prevent accidentally re-adding leads you no longer wish to contact.
 

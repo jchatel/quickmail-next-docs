@@ -1,6 +1,6 @@
 # LinkedIn Automation 🤖
 
-💡 The number of LinkedIn accounts you can add depends on your [plan](https://quickmail.com/pricing).
+💡 You can add unlimited LinkedIn accounts on every plan.
 
 **In this article:**
 

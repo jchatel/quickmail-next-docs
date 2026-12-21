@@ -1,6 +1,6 @@
 # Sending LinkedIn Connection Requests
 
-💡 The number of LinkedIn accounts that you can add will depend on your plan. It's 1 for Basic, 5 for Pro, and 15 for Expert.
+💡 You can add unlimited LinkedIn accounts on every plan.
 
 ## How does sending a LinkedIn connection request work?
 

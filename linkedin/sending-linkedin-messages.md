@@ -1,7 +1,5 @@
 # Sending LinkedIn Messages 💬
 
-💡 The number of LinkedIn accounts that you can add will depend on your plan. It's 1 for Basic, 5 for Pro, and 15 for Expert.
-
 **In this Article:**
 
 - How does sending LinkedIn Messages work

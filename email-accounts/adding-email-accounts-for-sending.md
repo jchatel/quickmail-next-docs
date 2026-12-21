@@ -106,7 +106,7 @@ When adding a Microsoft account, QuickMail automatically loads whichever email a
 
 ## How Many Email Accounts Can I Add?
 
-The number of email accounts you can add depends on your account plan. For a full breakdown, see our pricing guide: [https://quickmail.com/pricing/](https://quickmail.com/pricing/)
+You can add unlimited email accounts on all plans.
 
 **Pro tip:** If you want to increase the daily email volume of your account, the most effective approach is to use multiple email accounts. This allows you to spread the sending volume across accounts through inbox rotation.
 
