@@ -54,7 +54,7 @@ Go to LinkedIn → Select a LinkedIn account → Sending Tab → Maximum number 
 
 ## Where can I see replies to LinkedIn messages?
 
-Once a LinkedIn account is added to QuickMail, we will automatically scan it for replies every 1-6 hours. 
+Once a LinkedIn account is added to QuickMail, we will automatically scan it for replies about every hour during the day. 
 
 The replies are then collected and displayed on the Inbox page, allowing direct responses to LinkedIn messages.
 
