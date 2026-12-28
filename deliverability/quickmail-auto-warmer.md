@@ -140,7 +140,43 @@ Go to **Email** → click on an email account to open the quick view → go to t
 
 Auto-Warmer emails are automatically archived by default. However, if they are being forwarded to another email address that QuickMail does not have access to, you can set up a filter in that email address to automatically archive incoming Auto-Warmer emails.
 
-You can use the **imaginary company** and **product name** fields in your email account settings in QuickMail to create rules that automatically archive emails when those identifiers are detected. You can update these values in QuickMail at any time to make the filters more unique.
+Auto-Warmer emails contain the **imaginary company** and **product name** from your email account settings in QuickMail in the email body. Create a rule that automatically archives emails when the body contains one of these names. Don't filter on the subject line. You can update these values in QuickMail at any time to make the filters more unique.
+
+**Note:** In Gmail, create two separate filters, one for the imaginary company name and one for the imaginary product name. The screenshots show the steps for one name only, so repeat them for the other.
+
+### Gmail
+
+Create one filter for the imaginary company name, then repeat the steps for the imaginary product name.
+
+1. Click the **Show search options** icon at the right end of the search bar.
+
+![Gmail search options icon in the search bar](../images/gmail-search-options.png)
+
+2. Type the imaginary company name or product name in **Has the words**.
+3. Click **Create filter**.
+
+![Gmail filter with the imaginary company name in Has the words](../images/gmail-filter-has-the-words.png)
+
+4. Tick **Skip the Inbox (Archive it)**.
+5. Optional: tick **Also apply filter to matching conversations** to archive the Auto-Warmer emails already in the inbox.
+6. Click **Create filter**.
+
+![Gmail filter with Skip the Inbox ticked](../images/gmail-filter-skip-inbox.png)
+
+### Outlook
+
+Create one rule and add both names to it.
+
+**Note:** Open **Settings** first by clicking the gear icon in the top right corner of Outlook.
+
+1. Click **Mail**.
+2. Click **Rules**, then **Add new rule**, and give the rule a name, for example **Auto-Warmer**.
+3. Under **Add a condition**, select **Message body includes**.
+4. Type the imaginary company name and press **Enter**, then type the imaginary product name and press **Enter**. Each name shows up as its own entry.
+5. Under **Add an action**, select **Move to** and choose a folder.
+6. Click **Save**.
+
+![Outlook rule with Message body includes the imaginary company name and product name](../images/outlook-rule-body-filter.png)
 
 ## How to Set Imaginary Company and Product Names in Bulk?
 
