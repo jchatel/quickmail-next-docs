@@ -26,7 +26,7 @@ By incorporating LinkedIn Message steps into your campaigns, you have the capabi
 
 ## How many LinkedIn Messages can I send?
 
-To prevent the account from being restricted by LinkedIn, we put a daily limit of 40 LinkedIn messages per account.
+To prevent the account from being restricted by LinkedIn, we put a daily limit of 30 LinkedIn messages per account.
 
 If there's a need to send more, it's possible to add more LinkedIn accounts as needed without additional cost.
 

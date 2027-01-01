@@ -94,8 +94,6 @@ QuickMail's AI can analyze reply sentiment to automatically detect unsubscribe r
 
 ![screenshot](../images/008_file-8Igk7piHFV.png)
 
-**Note:** If the option to enable AI reply categorization is not available, AI is not included in your current plan. AI reply categorization is only available on the Expert plan.
-
 **Option 1:** To send additional emails via a sub-campaign to leads who asked to unsubscribe, select a campaign under **Optionally Start Lead on New Campaign**.
 
 ![screenshot](../images/009_file-YcjhdOtJsu.png)

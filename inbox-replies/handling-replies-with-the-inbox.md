@@ -140,7 +140,7 @@ To do this, go to the conversation → click the menu icon (vertical ellipsis) �
 
 ## Categorizing Replies
 
-Categorizing replies generates stats for positive and negative replies in the analytics. If you are on the Expert plan, replies will be categorized automatically.
+Categorizing replies generates stats for positive and negative replies in the analytics. When AI Reply Categorization is enabled, replies are automatically sorted into categories.
 
 To manually categorize a reply, go to the conversation → click the menu icon (vertical ellipsis) → **Change Reply Type** → select a reply category.
 

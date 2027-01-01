@@ -10,7 +10,7 @@
 
 ## What Is the AI Reply Categorization Feature?
 
-**Note:** AI Reply Categorization is only available on the Legacy Expert and Agency plans.
+**Note:** All plans include AI Reply Categorization.
 
 AI Reply Categorization automatically analyzes the sentiment of each reply you receive, categorizing it without requiring you to tag replies manually.
 
